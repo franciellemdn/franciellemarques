@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Francielle Marques — AI Engineer · LLMs, RAG & AI Agents</title>
-  <meta name="description" content="AI Research Engineer in Barcelona building LLM applications, RAG pipelines and AI agents. PhD in ICT." />
+  <title>Francielle Marques — AI Research Engineer · LLMs, RAG & AI Agents</title>
+  <meta name="description" content="AI Research Engineer in Barcelona turning research into reliable LLM systems: RAG, multi-turn agents, model evaluation and responsible AI." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.franciellemarques.com" />
-  <meta property="og:title" content="Francielle Marques — AI Engineer · LLMs, RAG & AI Agents" />
-  <meta property="og:description" content="I build LLM-powered products: RAG pipelines, multi-turn agents, fine-tuned and rigorously evaluated models. Based in Barcelona." />
+  <meta property="og:title" content="Francielle Marques — AI Research Engineer · LLMs, RAG & AI Agents" />
+  <meta property="og:description" content="I turn research into reliable AI systems: LLM applications, RAG pipelines, multi-turn agents and careful model evaluation. Based in Barcelona." />
   <meta property="og:image" content="https://www.franciellemarques.com/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -17,13 +17,13 @@
   <meta property="og:locale:alternate" content="pt_BR" />
   <meta property="og:locale:alternate" content="es_ES" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Francielle Marques — AI Engineer · LLMs, RAG & AI Agents" />
-  <meta name="twitter:description" content="I build LLM-powered products: RAG pipelines, multi-turn agents, fine-tuned and rigorously evaluated models." />
+  <meta name="twitter:title" content="Francielle Marques — AI Research Engineer · LLMs, RAG & AI Agents" />
+  <meta name="twitter:description" content="I turn research into reliable AI systems: LLM applications, RAG pipelines, multi-turn agents and careful model evaluation." />
   <meta name="twitter:image" content="https://www.franciellemarques.com/og-image.jpg" />
   <link rel="canonical" href="https://www.franciellemarques.com" />
   <meta name="robots" content="index, follow" />
   <meta name="author" content="Francielle Marques" />
-  <meta name="keywords" content="AI Engineer, LLM Engineer, Machine Learning Engineer, Generative AI, RAG, LangChain, LangGraph, AI Agents, NLP, Responsible AI, Barcelona, Francielle Marques" />
+  <meta name="keywords" content="AI Research Engineer, LLM Engineer, Machine Learning Engineer, Generative AI, RAG, LangChain, LangGraph, AI Agents, NLP, Responsible AI, Barcelona, Francielle Marques" />
   <meta name="theme-color" content="#2d6a4f" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ccircle cx=%2750%27 cy=%2750%27 r=%2745%27 fill=%27%232d6a4f%27/%3E%3Ctext x=%2750%27 y=%2766%27 font-family=%27Georgia%27 font-size=%2744%27 fill=%27white%27 text-anchor=%27middle%27%3EFM%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -73,12 +73,16 @@
     .hero-avatar{width:220px;height:220px;border-radius:50%;background:var(--off);border:2px solid var(--border);overflow:hidden;box-shadow:0 0 0 6px var(--off);}
     .hero-avatar img{width:100%;height:100%;object-fit:cover;object-position:center top;}
 
-    .metrics{max-width:1000px;margin:0 auto;padding:0 3rem 4rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+    .metrics{max-width:1000px;margin:0 auto;padding:0 3rem 4rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;}
     .metric{border:1px solid var(--border);border-radius:6px;padding:1.3rem 1.2rem;background:#fff;}
     .metric-num{font-family:var(--serif);font-size:2rem;color:var(--accent);line-height:1.1;margin-bottom:0.35rem;}
     .metric-txt{font-size:0.78rem;color:var(--muted);line-height:1.5;}
+    .metric-link{display:block;color:inherit;text-decoration:none;transition:border-color 0.3s var(--ease),transform 0.3s var(--ease);}
+    .metric-link:hover{border-color:var(--accent);transform:translateY(-2px);}
+    .metric-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
 
     .section-divider{height:1px;background:var(--border);}
+    section[id],.case[id],#hero,#publications{scroll-margin-top:80px;}
     .bg-off{background:var(--off);}
     .section{padding:5rem 3rem;max-width:1000px;margin:0 auto;}
     .section-label{font-size:0.68rem;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);margin-bottom:0.5rem;}
@@ -121,7 +125,7 @@
     .job li{font-size:0.87rem;color:var(--muted);padding-left:1rem;position:relative;line-height:1.6;}
     .job li::before{content:'';position:absolute;left:0;top:0.65em;width:5px;height:5px;border-radius:50%;background:var(--accent);}
 
-    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+    .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
     .skill-group{background:#fff;border:1px solid var(--border);border-radius:6px;padding:1.3rem;}
     .skill-group h3{font-size:0.72rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:0.7rem;}
     .skill-group .stack span{font-size:0.72rem;}
@@ -151,7 +155,7 @@
     .fade{opacity:0;transform:translateY(16px);transition:opacity 0.55s ease,transform 0.55s ease;}
     .fade.in{opacity:1;transform:none;}
     @media(max-width:900px){.nav-links{display:none;}.nav-hamburger{display:flex;}.metrics{grid-template-columns:repeat(2,1fr);}.skills-grid{grid-template-columns:repeat(2,1fr);}.case{grid-template-columns:1fr;}.case-side{border-left:none;border-top:1px solid var(--border);padding:1.2rem 0 0;}}
-    @media(max-width:640px){nav{padding:0 1.2rem;height:52px;}.nav-cta{display:none;}#hero{grid-template-columns:1fr;padding:6rem 1.4rem 3rem;min-height:auto;gap:2rem;}.hero-avatar{width:150px;height:150px;order:-1;}.metrics{padding:0 1.4rem 3rem;}.section{padding:3.5rem 1.4rem;}.cap-grid,.two-col,.skills-grid{grid-template-columns:1fr;}.case dl{grid-template-columns:1fr;gap:0.1rem;}.case dd{margin-bottom:0.6rem;}footer{padding:1.4rem;flex-direction:column;gap:0.3rem;text-align:center;}}
+    @media(max-width:640px){nav{padding:0 1.2rem;height:52px;}.nav-cta{display:none;}#hero{grid-template-columns:1fr;padding:6rem 1.4rem 3rem;min-height:auto;gap:2rem;}.hero-avatar{width:150px;height:150px;order:-1;}.metrics{grid-template-columns:1fr;padding:0 1.4rem 3rem;}.section{padding:3.5rem 1.4rem;}.cap-grid,.two-col,.skills-grid{grid-template-columns:1fr;}.case dl{grid-template-columns:1fr;gap:0.1rem;}.case dd{margin-bottom:0.6rem;}footer{padding:1.4rem;flex-direction:column;gap:0.3rem;text-align:center;}}
     @media(prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none;}.availability::before{animation:none;}}
   </style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-SL8CK2P3WJ"></script>
@@ -161,8 +165,8 @@
   <nav aria-label="Main navigation">
     <a href="#hero" class="nav-name">Francielle Marques</a>
     <ul class="nav-links">
-      <li><a href="#what" data-i18n="nav.what">What I do</a></li>
       <li><a href="#work" data-i18n="nav.work">Selected work</a></li>
+      <li><a href="#what" data-i18n="nav.what">Areas of work</a></li>
       <li><a href="#experience" data-i18n="nav.exp">Experience</a></li>
       <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
       <li><a href="#background" data-i18n="nav.bg">Background</a></li>
@@ -174,13 +178,13 @@
         <button class="lang-btn" id="btn-es" onclick="setLang('es')">ES</button>
       </div>
       <a href="#contact" class="nav-cta" data-i18n="nav.cta">Get in touch</a>
-      <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      <button class="nav-hamburger" id="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer"><span></span><span></span><span></span></button>
     </div>
   </nav>
   <div class="nav-drawer" id="nav-drawer">
     <ul>
-      <li><a href="#what" data-i18n="nav.what">What I do</a></li>
       <li><a href="#work" data-i18n="nav.work">Selected work</a></li>
+      <li><a href="#what" data-i18n="nav.what">Areas of work</a></li>
       <li><a href="#experience" data-i18n="nav.exp">Experience</a></li>
       <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
       <li><a href="#background" data-i18n="nav.bg">Background</a></li>
@@ -191,32 +195,125 @@
   <header id="hero">
     <div class="fade">
       <div class="availability" data-i18n="hero.avail">Based in Barcelona, Spain</div>
-      <div class="hero-eyebrow" data-i18n="hero.eyebrow">AI Research Engineer · LLMs & Generative AI</div>
+      <div class="hero-eyebrow" data-i18n="hero.eyebrow">AI Research Engineer · Applied LLM Systems</div>
       <h1>Francielle<br/><em>Marques</em></h1>
-      <p class="hero-bio" data-i18n="hero.bio">I build <strong>LLM-powered systems</strong>, from RAG pipelines and multi-turn AI agents to fine-tuned, rigorously evaluated models, and I turn research prototypes into tools that real users rely on. PhD in ICT with a focus on <strong>responsible, safe AI</strong>.</p>
+      <p class="hero-bio" data-i18n="hero.bio">I turn <strong>AI research into reliable systems</strong>—from RAG pipelines and multi-turn agents to fine-tuned, carefully evaluated models. PhD in ICT, focused on responsible AI and tools people can use.</p>
       <div class="hero-tags">
         <span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">AI Agents</span><span class="tag">LangChain · LangGraph</span><span class="tag" data-i18n="tag.ft">Fine-tuning & Evaluation</span><span class="tag">Python</span><span class="tag">Responsible AI</span>
       </div>
       <div class="hero-links">
-        <a href="NASCIMENTO_Francielle_Marques_AI_Research_Engineer.pdf" class="btn btn-primary" target="_blank" data-i18n="hero.cv">Download CV ↓</a>
-        <a href="https://linkedin.com/in/franciellemdn" class="btn btn-outline" target="_blank">LinkedIn</a>
-        <a href="https://github.com/franciellemdn" class="btn btn-outline" target="_blank">GitHub</a>
+        <a href="#work" class="btn btn-primary" data-i18n="hero.work">Explore selected work</a>
+        <a href="https://linkedin.com/in/franciellemdn" class="btn btn-outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/franciellemdn" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="#contact" class="btn btn-outline" data-i18n="nav.cta">Get in touch</a>
       </div>
     </div>
-    <div class="hero-avatar fade"><img src="francielle.png" alt="Francielle Marques, AI Research Engineer in Barcelona" /></div>
+    <div class="hero-avatar fade"><img src="../francielle.png" alt="Francielle Marques, AI Research Engineer in Barcelona" /></div>
   </header>
 
   <section class="metrics" aria-label="Highlights">
-    <div class="metric fade"><div class="metric-num">0.87</div><div class="metric-txt" data-i18n="m1">F1 score of my fine-tuned GPT-3 model, beating classical ML baselines</div></div>
-    <div class="metric fade"><div class="metric-num">κ 0.77</div><div class="metric-txt" data-i18n="m2">Agreement between the model and human annotators</div></div>
-    <div class="metric fade"><div class="metric-num">10</div><div class="metric-txt" data-i18n="m3">Peer-reviewed publications (IEEE, Springer LNCS, Taylor & Francis)</div></div>
-    <div class="metric fade"><div class="metric-num">7</div><div class="metric-txt" data-i18n="m4">Partner organisations in the EU AI project I contribute to</div></div>
+    <a class="metric metric-link fade" href="#case-gpt3"><div class="metric-num">0.87</div><div class="metric-txt" data-i18n="m1">F1 score for a fine-tuned GPT-3 classifier, above classical ML baselines</div></a>
+    <a class="metric metric-link fade" href="#case-gpt3"><div class="metric-num">κ 0.77</div><div class="metric-txt" data-i18n="m2">Agreement with human annotators on classroom transcript coding</div></a>
+    <a class="metric metric-link fade" href="#publications"><div class="metric-num">10</div><div class="metric-txt" data-i18n="m3">Peer-reviewed publications across IEEE, Springer LNCS and Taylor & Francis</div></a>
   </section>
 
   <div class="section-divider"></div>
+  <section id="work"><div class="section">
+    <div class="section-label fade" data-i18n="nav.work">Selected work</div>
+    <h2 class="fade" data-i18n="work.title">Case studies</h2>
+    <p class="section-intro fade" data-i18n="work.intro">Selected projects that show how I turn research and technical ideas into systems with measurable outcomes.</p>
+    <div class="cases">
+
+      <article class="case fade" id="case-factria">
+        <div>
+          <div class="case-kicker" data-i18n="k1">Generative AI assistant</div>
+          <h3 data-i18n="w1.t">An AI chatbot that helps people question data instead of blindly trusting it</h3>
+          <dl>
+            <dt data-i18n="lbl.p">Problem</dt><dd data-i18n="w1.p">Decision-makers were reading analytics dashboards at face value and missing hidden sources of bias.</dd>
+            <dt data-i18n="lbl.b">My contribution</dt><dd data-i18n="w1.b">Designed FACTRIA to organise biasing factors across four areas, then used it to ground a generative-AI chatbot that prompts users to ask better questions about their data.</dd>
+            <dt data-i18n="lbl.r">Outcome</dt><dd data-i18n="w1.r">Evaluated with real stakeholders on four authentic cases; accepted in the Journal of Universal Computer Science.</dd>
+          </dl>
+        </div>
+        <div class="case-side">
+          <div class="case-result">4 <small data-i18n="w1.s">real-world cases evaluated with stakeholders</small></div>
+          <div class="stack"><span>LLMs</span><span>Prompt engineering</span><span>Python</span><span>Guardrails</span></div>
+          <a class="case-link" href="https://arxiv.org/abs/2610.07205" target="_blank" rel="noopener noreferrer" data-i18n="lbl.paper">Read the paper ↗</a>
+        </div>
+      </article>
+
+      <article class="case fade" id="case-rag">
+        <div>
+          <div class="case-kicker" data-i18n="k6">Current research · LLM systems</div>
+          <h3 data-i18n="w6.t">RAG pipelines and multi-turn agents</h3>
+          <dl>
+            <dt data-i18n="lbl.p">Problem</dt><dd data-i18n="w6.p">Research prototypes need grounded retrieval and reliable multi-step interactions.</dd>
+            <dt data-i18n="lbl.b">My contribution</dt><dd data-i18n="w6.b">Build end-to-end RAG pipelines and autonomous agents with LangChain and LangGraph, integrating OpenAI and Hugging Face models.</dd>
+            <dt data-i18n="w6.label">Focus</dt><dd data-i18n="w6.focus">RAG pipelines, multi-turn agent workflows and model integration.</dd>
+          </dl>
+        </div>
+        <div class="case-side">
+          <div class="case-result" data-i18n="w6.big">Applied LLM systems <small>RAG pipelines and multi-turn agents</small></div>
+          <div class="stack"><span>RAG</span><span>LangChain</span><span>LangGraph</span><span>OpenAI</span><span>Hugging Face</span></div>
+        </div>
+      </article>
+
+      <article class="case fade" id="case-gpt3">
+        <div>
+          <div class="case-kicker" data-i18n="k2">LLM fine-tuning · NLP</div>
+          <h3 data-i18n="w2.t">Automating hours of manual text annotation with a fine-tuned GPT-3</h3>
+          <dl>
+            <dt data-i18n="lbl.p">Problem</dt><dd data-i18n="w2.p">Coding classroom transcripts by hand was slow, expensive and hard to scale.</dd>
+            <dt data-i18n="lbl.b">My contribution</dt><dd data-i18n="w2.b">A text classifier based on a fine-tuned GPT-3 (curie) model, benchmarked against classical machine-learning baselines.</dd>
+            <dt data-i18n="lbl.r">Outcome</dt><dd data-i18n="w2.r">The fine-tuned model was the best performer and reached substantial agreement with human annotators. Published at EC-TEL 2023 (Springer LNCS).</dd>
+          </dl>
+        </div>
+        <div class="case-side">
+          <div class="case-result">F1 0.87 <small data-i18n="w2.s">κ = 0.77 against human annotators</small></div>
+          <div class="stack"><span>OpenAI fine-tuning</span><span>scikit-learn</span><span>Text classification</span><span>Python</span></div>
+          <a class="case-link" href="https://link.springer.com/chapter/10.1007/978-3-031-42682-7_3" target="_blank" rel="noopener noreferrer" data-i18n="lbl.paper">Read the paper ↗</a>
+        </div>
+      </article>
+
+      <article class="case fade" id="case-fairness">
+        <div>
+          <div class="case-kicker" data-i18n="k4">Data science · Fairness</div>
+          <h3 data-i18n="w4.t">Detecting bias in large-scale institutional data</h3>
+          <dl>
+            <dt data-i18n="lbl.p">Problem</dt><dd data-i18n="w4.p">A university relied on survey scores for decisions without knowing whether those scores were biased.</dd>
+            <dt data-i18n="lbl.b">My contribution</dt><dd data-i18n="w4.b">End-to-end analysis pipelines covering data curation, exploratory analysis and hypothesis testing across several years and departments.</dd>
+            <dt data-i18n="lbl.r">Outcome</dt><dd data-i18n="w4.r">Found evidence of gender bias against women, strongest at the extremes of the score distribution, and presented the results to institutional decision-makers.</dd>
+          </dl>
+        </div>
+        <div class="case-side">
+          <div class="case-result" data-i18n="w4.big">Multi-year <small>university-wide data across departments</small></div>
+          <div class="stack"><span>Python</span><span>R</span><span>pandas</span><span>SciPy</span><span>Statistics</span></div>
+          <a class="case-link" href="https://www.tandfonline.com/doi/full/10.1080/2331186X.2024.2375183" target="_blank" rel="noopener noreferrer" data-i18n="lbl.paper">Read the paper ↗</a>
+        </div>
+      </article>
+
+      <article class="case fade" id="case-passageiro">
+        <div>
+          <div class="case-kicker" data-i18n="k5">Side project · Full stack</div>
+          <h3>Passageiro Inteligente</h3>
+          <dl>
+            <dt data-i18n="lbl.p">Problem</dt><dd data-i18n="w5.p">Frequent flyers struggle to keep track of miles and loyalty points spread across many programmes.</dd>
+            <dt data-i18n="lbl.b">My contribution</dt><dd data-i18n="w5.b">A full-stack dashboard, designed and built end to end, for entries, redemptions and balances, with interactive data visualisations and a relational database.</dd>
+            <dt data-i18n="lbl.r">Outcome</dt><dd data-i18n="w5.r">A live product at passageirointeligente.com.</dd>
+          </dl>
+        </div>
+        <div class="case-side">
+          <div class="case-result" data-i18n="w5.big">Live <small>product, built solo</small></div>
+          <div class="stack"><span>JavaScript</span><span>HTML/CSS</span><span>MySQL</span><span>Data viz</span></div>
+          <a class="case-link" href="https://passageirointeligente.com" target="_blank" rel="noopener noreferrer" data-i18n="lbl.visit">Visit the site ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </div></section>
+
+  <div class="section-divider"></div>
   <section id="what" class="bg-off"><div class="section">
-    <div class="section-label fade" data-i18n="nav.what">What I do</div>
+    <div class="section-label fade" data-i18n="nav.what">Areas of work</div>
     <h2 class="fade" data-i18n="what.title">What I work on</h2>
     <p class="section-intro fade" data-i18n="what.intro">I work across the full cycle: framing the problem, building the system, measuring whether it actually works, and making sure it behaves safely.</p>
     <div class="cap-grid">
@@ -228,88 +325,10 @@
   </div></section>
 
   <div class="section-divider"></div>
-  <section id="work"><div class="section">
-    <div class="section-label fade" data-i18n="nav.work">Selected work</div>
-    <h2 class="fade" data-i18n="work.title">Case studies</h2>
-    <p class="section-intro fade" data-i18n="work.intro">A few projects that show how I approach real problems, and what came out of them.</p>
-    <div class="cases">
-
-      <article class="case fade">
-        <div>
-          <div class="case-kicker" data-i18n="k1">Generative AI assistant</div>
-          <h3 data-i18n="w1.t">An AI chatbot that helps people question data instead of blindly trusting it</h3>
-          <dl>
-            <dt data-i18n="lbl.p">Problem</dt><dd data-i18n="w1.p">Decision-makers were reading analytics dashboards at face value and missing hidden sources of bias.</dd>
-            <dt data-i18n="lbl.b">Built</dt><dd data-i18n="w1.b">FACTRIA, a framework that maps biasing factors across four areas, used to ground a generative-AI chatbot that asks users the right critical questions rather than handing them answers.</dd>
-            <dt data-i18n="lbl.r">Outcome</dt><dd data-i18n="w1.r">Evaluated with real stakeholders on four authentic cases; accepted in the Journal of Universal Computer Science.</dd>
-          </dl>
-        </div>
-        <div class="case-side">
-          <div class="case-result">4 <small data-i18n="w1.s">real-world cases evaluated with stakeholders</small></div>
-          <div class="stack"><span>LLMs</span><span>Prompt engineering</span><span>Python</span><span>Guardrails</span></div>
-          <a class="case-link" href="https://arxiv.org/abs/2610.07205" target="_blank" data-i18n="lbl.paper">Read the paper ↗</a>
-        </div>
-      </article>
-
-      <article class="case fade">
-        <div>
-          <div class="case-kicker" data-i18n="k2">LLM fine-tuning · NLP</div>
-          <h3 data-i18n="w2.t">Automating hours of manual text annotation with a fine-tuned GPT-3</h3>
-          <dl>
-            <dt data-i18n="lbl.p">Problem</dt><dd data-i18n="w2.p">Coding classroom transcripts by hand was slow, expensive and hard to scale.</dd>
-            <dt data-i18n="lbl.b">Built</dt><dd data-i18n="w2.b">A text classifier based on a fine-tuned GPT-3 (curie) model, benchmarked against classical machine-learning baselines.</dd>
-            <dt data-i18n="lbl.r">Outcome</dt><dd data-i18n="w2.r">The fine-tuned model was the best performer and reached substantial agreement with human annotators. Published at EC-TEL 2023 (Springer LNCS).</dd>
-          </dl>
-        </div>
-        <div class="case-side">
-          <div class="case-result">F1 0.87 <small data-i18n="w2.s">κ = 0.77 against human annotators</small></div>
-          <div class="stack"><span>OpenAI fine-tuning</span><span>scikit-learn</span><span>Text classification</span><span>Python</span></div>
-          <a class="case-link" href="https://link.springer.com/chapter/10.1007/978-3-031-42682-7_3" target="_blank" data-i18n="lbl.paper">Read the paper ↗</a>
-        </div>
-      </article>
-
-      <article class="case fade">
-        <div>
-          <div class="case-kicker" data-i18n="k4">Data science · Fairness</div>
-          <h3 data-i18n="w4.t">Detecting bias in large-scale institutional data</h3>
-          <dl>
-            <dt data-i18n="lbl.p">Problem</dt><dd data-i18n="w4.p">A university relied on survey scores for decisions without knowing whether those scores were biased.</dd>
-            <dt data-i18n="lbl.b">Built</dt><dd data-i18n="w4.b">End-to-end analysis pipelines covering data curation, exploratory analysis and hypothesis testing across several years and departments.</dd>
-            <dt data-i18n="lbl.r">Outcome</dt><dd data-i18n="w4.r">Found evidence of gender bias against women, strongest at the extremes of the score distribution, and presented the results to institutional decision-makers.</dd>
-          </dl>
-        </div>
-        <div class="case-side">
-          <div class="case-result" data-i18n="w4.big">Multi-year <small>university-wide data across departments</small></div>
-          <div class="stack"><span>Python</span><span>R</span><span>pandas</span><span>SciPy</span><span>Statistics</span></div>
-          <a class="case-link" href="https://www.tandfonline.com/doi/full/10.1080/2331186X.2024.2375183" target="_blank" data-i18n="lbl.paper">Read the paper ↗</a>
-        </div>
-      </article>
-
-      <article class="case fade">
-        <div>
-          <div class="case-kicker" data-i18n="k5">Side project · Full stack</div>
-          <h3>Passageiro Inteligente</h3>
-          <dl>
-            <dt data-i18n="lbl.p">Problem</dt><dd data-i18n="w5.p">Frequent flyers struggle to keep track of miles and loyalty points spread across many programmes.</dd>
-            <dt data-i18n="lbl.b">Built</dt><dd data-i18n="w5.b">A full-stack dashboard, designed and built end to end, for entries, redemptions and balances, with interactive data visualisations and a relational database.</dd>
-            <dt data-i18n="lbl.r">Outcome</dt><dd data-i18n="w5.r">A live product at passageirointeligente.com.</dd>
-          </dl>
-        </div>
-        <div class="case-side">
-          <div class="case-result" data-i18n="w5.big">Live <small>product, built solo</small></div>
-          <div class="stack"><span>JavaScript</span><span>HTML/CSS</span><span>MySQL</span><span>Data viz</span></div>
-          <a class="case-link" href="https://passageirointeligente.com" target="_blank" data-i18n="lbl.visit">Visit the site ↗</a>
-        </div>
-      </article>
-
-    </div>
-  </div></section>
-
-  <div class="section-divider"></div>
   <section id="experience" class="bg-off"><div class="section">
     <div class="section-label fade" data-i18n="nav.exp">Experience</div>
     <h2 class="fade" data-i18n="exp.title">Where I've worked</h2>
-    <p class="section-intro fade"></p>
+    <p class="section-intro fade" data-i18n="exp.intro">From current LLM research and applied prototypes to NLP research, teaching and enterprise systems.</p>
     <div class="timeline">
       <div class="job fade">
         <div class="job-when" data-i18n="j1.when">Oct 2025 – Present</div>
@@ -318,7 +337,7 @@
         <ul>
           <li data-i18n="j1.a">Build RAG pipelines and multi-turn autonomous agents with LangChain and LangGraph, integrating OpenAI and Hugging Face models.</li>
           <li data-i18n="j1.b">Designed FACTRIA and a generative-AI chatbot grounded in it, evaluated with stakeholders on four real cases.</li>
-          <li data-i18n="j1.c">Turn research prototypes into working tools for partners in the seven-member Erasmus+ IDEAL consortium.</li>
+          <li data-i18n="j1.c">Turn research prototypes into working tools used by real stakeholders.</li>
         </ul>
       </div>
       <div class="job fade">
@@ -354,14 +373,12 @@
   <section id="skills"><div class="section">
     <div class="section-label fade" data-i18n="nav.skills">Skills</div>
     <h2 class="fade" data-i18n="skills.title">Tech stack</h2>
-    <p class="section-intro fade"></p>
+    <p class="section-intro fade" data-i18n="skills.intro">A focused toolkit, grounded in the projects and results shown above.</p>
     <div class="skills-grid">
-      <div class="skill-group fade"><h3 data-i18n="s1">LLMs & Agents</h3><div class="stack"><span>LangChain</span><span>LangGraph</span><span>OpenAI API</span><span>RAG</span><span>Autonomous agents</span><span>Prompt engineering</span><span>LLM evaluation</span></div></div>
-      <div class="skill-group fade"><h3 data-i18n="s2">ML & Deep Learning</h3><div class="stack"><span>PyTorch</span><span>Hugging Face Transformers</span><span>scikit-learn</span><span>LLM fine-tuning</span></div></div>
-      <div class="skill-group fade"><h3 data-i18n="s3">NLP & Search</h3><div class="stack"><span>Text classification</span><span>Dense embeddings</span><span>Vector search</span><span>Neural IR</span><span>BM25</span><span>TF-IDF</span></div></div>
-      <div class="skill-group fade"><h3 data-i18n="s4">Languages</h3><div class="stack"><span>Python</span><span>SQL</span><span>R</span><span>JavaScript</span></div></div>
-      <div class="skill-group fade"><h3 data-i18n="s5">Data & Statistics</h3><div class="stack"><span>pandas</span><span>NumPy</span><span>SciPy</span><span>Hypothesis testing</span><span>Bias & fairness analysis</span></div></div>
-      <div class="skill-group fade"><h3 data-i18n="s6">Tools & Cloud</h3><div class="stack"><span>Git</span><span>Jupyter</span><span>Oracle Cloud (OCI)</span><span>matplotlib</span><span>Plotly</span><span>MySQL</span></div></div>
+      <div class="skill-group fade"><h3 data-i18n="s1">LLM systems & agents</h3><div class="stack"><span>RAG</span><span>LangChain</span><span>LangGraph</span><span>OpenAI API</span><span>Autonomous agents</span><span>Prompt engineering</span></div></div>
+      <div class="skill-group fade"><h3 data-i18n="s2">ML, fine-tuning & evaluation</h3><div class="stack"><span>PyTorch</span><span>Hugging Face Transformers</span><span>scikit-learn</span><span>LLM fine-tuning</span><span>Model evaluation</span></div></div>
+      <div class="skill-group fade"><h3 data-i18n="s3">NLP, search & responsible AI</h3><div class="stack"><span>Text classification</span><span>Dense embeddings</span><span>Vector search</span><span>Neural IR</span><span>BM25</span><span>Bias & fairness analysis</span></div></div>
+      <div class="skill-group fade"><h3 data-i18n="s4">Data & engineering</h3><div class="stack"><span>Python</span><span>SQL</span><span>R</span><span>pandas</span><span>SciPy</span><span>Git</span><span>Jupyter</span><span>Oracle Cloud</span></div></div>
     </div>
   </div></section>
 
@@ -369,7 +386,7 @@
   <section id="background" class="bg-off"><div class="section">
     <div class="section-label fade" data-i18n="nav.bg">Background</div>
     <h2 class="fade" data-i18n="bg.title">Education & research</h2>
-    <p class="section-intro fade"></p>
+    <p class="section-intro fade" data-i18n="bg.intro">Research depth in responsible AI, supported by applied engineering and a strong publication record.</p>
     <div class="two-col">
       <div class="fade">
         <div class="sub-h" data-i18n="bg.edu">Education</div>
@@ -383,12 +400,12 @@
         </div>
       </div>
       <div class="fade">
-        <div class="sub-h" data-i18n="bg.pubs">Selected publications</div>
-        <div class="pub"><a href="https://arxiv.org/abs/2610.07205" target="_blank">Responsible Institutional Analytics: Interpreting Bias with AI Support</a><p>2026 · <em>Journal of Universal Computer Science</em></p></div>
-        <div class="pub"><a href="https://link.springer.com/chapter/10.1007/978-3-031-42682-7_3" target="_blank">Generative Pre-trained Transformers for Coding Text Data?</a><p>2023 · <em>EC-TEL, Springer LNCS</em></p></div>
-        <div class="pub"><a href="https://link.springer.com/article/10.1007/s44322-025-00030-3" target="_blank">Beyond Bias in Student Satisfaction Surveys</a><p>2025 · <em>Journal of New Approaches in Educational Research</em></p></div>
-        <div class="pub"><a href="https://www.tandfonline.com/doi/full/10.1080/2331186X.2024.2375183" target="_blank">Measuring Gender Bias in Student Satisfaction in Higher Education</a><p>2024 · <em>Cogent Education</em></p></div>
-        <div style="margin-top:1.2rem"><a href="https://scholar.google.com/citations?user=-g0cVvcAAAAJ&hl=en" class="btn btn-outline" target="_blank" data-i18n="bg.scholar">All 10 publications on Google Scholar ↗</a></div>
+        <div class="sub-h" id="publications" data-i18n="bg.pubs">Selected publications</div>
+        <div class="pub"><a href="https://arxiv.org/abs/2610.07205" target="_blank" rel="noopener noreferrer">Responsible Institutional Analytics: Interpreting Bias with AI Support</a><p data-i18n="p1.meta">2026 · Accepted, Journal of Universal Computer Science</p></div>
+        <div class="pub"><a href="https://link.springer.com/chapter/10.1007/978-3-031-42682-7_3" target="_blank" rel="noopener noreferrer">Generative Pre-trained Transformers for Coding Text Data?</a><p>2023 · <em>EC-TEL, Springer LNCS</em></p></div>
+        <div class="pub"><a href="https://link.springer.com/article/10.1007/s44322-025-00030-3" target="_blank" rel="noopener noreferrer">Beyond Bias in Student Satisfaction Surveys</a><p>2025 · <em>Journal of New Approaches in Educational Research</em></p></div>
+        <div class="pub"><a href="https://www.tandfonline.com/doi/full/10.1080/2331186X.2024.2375183" target="_blank" rel="noopener noreferrer">Measuring Gender Bias in Student Satisfaction in Higher Education</a><p>2024 · <em>Cogent Education</em></p></div>
+        <div style="margin-top:1.2rem"><a href="https://scholar.google.com/citations?user=-g0cVvcAAAAJ&hl=en" class="btn btn-outline" target="_blank" rel="noopener noreferrer" data-i18n="bg.scholar">All 10 publications on Google Scholar ↗</a></div>
       </div>
     </div>
   </div></section>
@@ -400,9 +417,8 @@
     <p class="section-intro fade" data-i18n="ct.intro">I'm always happy to talk about LLMs, generative AI and applied machine learning, whether it's a new project, a collaboration or simply exchanging ideas.</p>
     <div class="contact-links fade">
       <a href="mailto:franciellemarques15@gmail.com" class="btn btn-primary">franciellemarques15@gmail.com</a>
-      <a href="https://linkedin.com/in/franciellemdn" class="btn btn-outline" target="_blank">LinkedIn</a>
-      <a href="https://github.com/franciellemdn" class="btn btn-outline" target="_blank">GitHub</a>
-      <a href="NASCIMENTO_Francielle_Marques_AI_Research_Engineer.pdf" class="btn btn-outline" target="_blank" data-i18n="hero.cv">Download CV ↓</a>
+      <a href="https://linkedin.com/in/franciellemdn" class="btn btn-outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/franciellemdn" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
   </div></section>
 
@@ -410,64 +426,75 @@
 
   <script>
     var T={
-    pt:{"nav.what":"O que faço","nav.work":"Projetos","nav.exp":"Experiência","nav.skills":"Competências","nav.bg":"Formação","nav.cta":"Fale comigo",
-    "hero.avail":"Baseada em Barcelona, Espanha","hero.eyebrow":"AI Research Engineer · LLMs e IA Generativa",
-    "hero.bio":"Desenvolvo <strong>sistemas baseados em LLMs</strong>, de pipelines de RAG e agentes de IA com múltiplos turnos a modelos ajustados (fine-tuning) e avaliados com rigor, e transformo protótipos de pesquisa em ferramentas usadas por pessoas reais. Doutora em TIC com foco em <strong>IA responsável e segura</strong>.",
-    "tag.ft":"Fine-tuning e avaliação","hero.cv":"Baixar CV ↓",
-    "m1":"F1 do meu modelo GPT-3 ajustado, superando os modelos clássicos de ML","m2":"Concordância entre o modelo e anotadores humanos","m3":"Publicações revisadas por pares (IEEE, Springer LNCS, Taylor & Francis)","m4":"Organizações parceiras no projeto europeu de IA em que atuo",
-    "what.title":"No que eu trabalho","what.intro":"Atuo no ciclo completo: definir o problema, construir o sistema, medir se ele realmente funciona e garantir que se comporte de forma segura.",
-    "c1.t":"Aplicações com LLMs e agentes de IA","c1.d":"Agentes conversacionais autônomos com raciocínio em múltiplos turnos, construídos com LangChain e LangGraph e conectados a modelos da OpenAI e do Hugging Face.",
-    "c2.t":"Retrieval-Augmented Generation (RAG)","c2.d":"Pipelines de RAG de ponta a ponta: embeddings densos, busca vetorial, recuperação e geração fundamentada, para que as respostas venham dos seus próprios dados.",
-    "c3.t":"Fine-tuning e avaliação de modelos","c3.d":"Ajuste de modelos de linguagem e comparação com baselines e com o julgamento humano, usando métricas claras (F1, κ de Cohen) em vez de achismo.",
-    "c4.t":"IA responsável e segura","c4.d":"Detecção de vieses, análise de equidade e frameworks que orientam assistentes de IA generativa a um comportamento seguro e sensível ao contexto.",
-    "work.title":"Estudos de caso","work.intro":"Alguns projetos que mostram como abordo problemas reais e o que resultou deles.",
-    "lbl.p":"Problema","lbl.b":"Solução","lbl.r":"Resultado","lbl.paper":"Ler o artigo ↗","lbl.visit":"Visitar o site ↗",
-    "k1":"Assistente de IA generativa","w1.t":"Um chatbot de IA que ajuda as pessoas a questionar os dados em vez de confiar cegamente neles","w1.p":"Gestores liam dashboards de analytics ao pé da letra e não percebiam fontes ocultas de viés.","w1.b":"FACTRIA, um framework que mapeia fatores de viés em quatro áreas, usado para fundamentar um chatbot de IA generativa que faz as perguntas críticas certas em vez de entregar respostas prontas.","w1.r":"Avaliado com usuários reais em quatro casos autênticos; aceito no Journal of Universal Computer Science.","w1.s":"casos reais avaliados com usuários",
-    "k2":"Fine-tuning de LLM · PLN","w2.t":"Automatizando horas de anotação manual de textos com um GPT-3 ajustado","w2.p":"Codificar transcrições de aulas à mão era lento, caro e difícil de escalar.","w2.b":"Um classificador de texto baseado em um modelo GPT-3 (curie) ajustado, comparado com modelos clássicos de machine learning.","w2.r":"O modelo ajustado teve o melhor desempenho e alcançou concordância substancial com anotadores humanos. Publicado no EC-TEL 2023 (Springer LNCS).","w2.s":"κ = 0,77 em relação a anotadores humanos",
-    "k4":"Ciência de dados · Equidade","w4.t":"Detecção de vieses em dados institucionais em larga escala","w4.p":"Uma universidade tomava decisões com base em notas de pesquisas sem saber se essas notas tinham vieses.","w4.b":"Pipelines de análise de ponta a ponta, com curadoria de dados, análise exploratória e testes de hipótese ao longo de vários anos e departamentos.","w4.r":"Encontrou evidências de viés de gênero contra mulheres, mais forte nos extremos da distribuição das notas, e apresentou os resultados aos gestores da instituição.","w4.big":"Vários anos <small>de dados de toda a universidade, em vários departamentos</small>",
-    "k5":"Projeto pessoal · Full stack","w5.p":"Quem viaja com frequência tem dificuldade em acompanhar milhas e pontos espalhados por vários programas.","w5.b":"Um dashboard full stack, projetado e construído de ponta a ponta, para lançamentos, resgates e saldos, com visualizações interativas e banco de dados relacional.","w5.r":"Produto no ar em passageirointeligente.com.","w5.big":"No ar <small>produto construído sozinha</small>",
-    "exp.title":"Onde trabalhei","j1.when":"Out 2025 – atual","j1.t":"Pesquisadora de Pós-Doutorado, LLMs e IA Generativa","j1.a":"Construo pipelines de RAG e agentes autônomos com múltiplos turnos usando LangChain e LangGraph, integrando modelos da OpenAI e do Hugging Face.","j1.b":"Criei o FACTRIA e um chatbot de IA generativa baseado nele, avaliado com usuários em quatro casos reais.","j1.c":"Transformo protótipos de pesquisa em ferramentas para parceiros do consórcio Erasmus+ IDEAL, com sete membros.",
-    "j2.t":"Pesquisadora de Doutorado, PLN e IA Responsável","j2.a":"Fiz fine-tuning do GPT-3 para automatizar a codificação qualitativa de textos (F1 = 0,87, κ = 0,77 em relação a anotadores humanos).","j2.b":"Construí pipelines de dados de ponta a ponta para detectar e medir vieses em grandes bases institucionais.","j2.c":"Apresentei resultados a gestores da instituição; 5 artigos como primeira autora, incluindo o IEEE ICALT 2025.",
-    "j3.t":"Professora Assistente, Recuperação de Informação","j3.org":"UPF · Graduação em Engenharia Matemática em Ciência de Dados","j3.a":"Ensinei busca e ranqueamento, de TF-IDF e BM25 a embeddings densos, IR neural e RAG, e orientei alunos na construção desses sistemas em Python.",
-    "j4.t":"Gerente de TI","j4.a":"Liderei a implantação do ERP em toda a empresa (Financeiro, RH, Logística, Vendas e Contabilidade), sendo responsável pelos requisitos de integração, pela migração de dados e pelo alinhamento com as áreas.",
-    "skills.title":"Stack técnica","s1":"LLMs e agentes","s2":"ML e Deep Learning","s3":"PLN e busca","s4":"Linguagens","s5":"Dados e estatística","s6":"Ferramentas e nuvem",
-    "bg.title":"Formação e pesquisa","bg.edu":"Formação","e1":"Doutorado em Tecnologias da Informação e Comunicação","e2":"Mestrado em Ciência da Computação (Machine Learning)","e3":"Bacharelado em Ciência da Computação","l1":"Português","l1v":"nativo","l2":"Inglês","l2v":"fluente","l3":"Espanhol","l3v":"profissional","bg.pubs":"Publicações selecionadas","bg.scholar":"Todas as 10 publicações no Google Scholar ↗",
-    "ct.title":"Vamos conversar","ct.intro":"Gosto de conversar sobre LLMs, IA generativa e machine learning aplicado, seja sobre um novo projeto, uma colaboração ou só para trocar ideias.","footer":"Barcelona, Espanha"},
-    es:{"nav.what":"Qué hago","nav.work":"Proyectos","nav.exp":"Experiencia","nav.skills":"Habilidades","nav.bg":"Formación","nav.cta":"Contacto",
-    "hero.avail":"Con base en Barcelona, España","hero.eyebrow":"AI Research Engineer · LLMs e IA Generativa",
-    "hero.bio":"Desarrollo <strong>sistemas basados en LLMs</strong>, desde pipelines de RAG y agentes de IA multiturno hasta modelos ajustados (fine-tuning) y evaluados con rigor, y convierto prototipos de investigación en herramientas que usan personas reales. Doctora en TIC con foco en <strong>IA responsable y segura</strong>.",
-    "tag.ft":"Fine-tuning y evaluación","hero.cv":"Descargar CV ↓",
-    "m1":"F1 de mi modelo GPT-3 ajustado, superando a los modelos clásicos de ML","m2":"Concordancia entre el modelo y anotadores humanos","m3":"Publicaciones revisadas por pares (IEEE, Springer LNCS, Taylor & Francis)","m4":"Organizaciones socias en el proyecto europeo de IA en el que participo",
-    "what.title":"En qué trabajo","what.intro":"Trabajo en todo el ciclo: plantear el problema, construir el sistema, medir si realmente funciona y asegurar que se comporte de forma segura.",
-    "c1.t":"Aplicaciones con LLMs y agentes de IA","c1.d":"Agentes conversacionales autónomos con razonamiento multiturno, construidos con LangChain y LangGraph y conectados a modelos de OpenAI y Hugging Face.",
-    "c2.t":"Retrieval-Augmented Generation (RAG)","c2.d":"Pipelines de RAG de principio a fin: embeddings densos, búsqueda vectorial, recuperación y generación fundamentada, para que las respuestas salgan de tus propios datos.",
-    "c3.t":"Fine-tuning y evaluación de modelos","c3.d":"Ajuste de modelos de lenguaje y comparación con baselines y con el juicio humano, con métricas claras (F1, κ de Cohen) en lugar de suposiciones.",
-    "c4.t":"IA responsable y segura","c4.d":"Detección de sesgos, análisis de equidad y frameworks que orientan a los asistentes de IA generativa hacia un comportamiento seguro y sensible al contexto.",
-    "work.title":"Casos de estudio","work.intro":"Algunos proyectos que muestran cómo abordo problemas reales y qué resultados obtuve.",
-    "lbl.p":"Problema","lbl.b":"Solución","lbl.r":"Resultado","lbl.paper":"Leer el artículo ↗","lbl.visit":"Visitar el sitio ↗",
-    "k1":"Asistente de IA generativa","w1.t":"Un chatbot de IA que ayuda a cuestionar los datos en lugar de confiar ciegamente en ellos","w1.p":"Los responsables leían los dashboards de analítica al pie de la letra y pasaban por alto fuentes ocultas de sesgo.","w1.b":"FACTRIA, un framework que organiza los factores de sesgo en cuatro áreas, usado para fundamentar un chatbot de IA generativa que plantea las preguntas críticas adecuadas en lugar de dar respuestas hechas.","w1.r":"Evaluado con usuarios reales en cuatro casos auténticos; aceptado en el Journal of Universal Computer Science.","w1.s":"casos reales evaluados con usuarios",
-    "k2":"Fine-tuning de LLM · PLN","w2.t":"Automatizar horas de anotación manual de textos con un GPT-3 ajustado","w2.p":"Codificar a mano las transcripciones de clase era lento, costoso y difícil de escalar.","w2.b":"Un clasificador de texto basado en un modelo GPT-3 (curie) ajustado, comparado con modelos clásicos de machine learning.","w2.r":"El modelo ajustado fue el de mejor rendimiento y alcanzó una concordancia sustancial con anotadores humanos. Publicado en EC-TEL 2023 (Springer LNCS).","w2.s":"κ = 0,77 frente a anotadores humanos",
-    "k4":"Ciencia de datos · Equidad","w4.t":"Detección de sesgos en datos institucionales a gran escala","w4.p":"Una universidad tomaba decisiones basadas en encuestas sin saber si esas puntuaciones estaban sesgadas.","w4.b":"Pipelines de análisis de principio a fin, con curación de datos, análisis exploratorio y contraste de hipótesis a lo largo de varios años y departamentos.","w4.r":"Encontró evidencia de sesgo de género contra las mujeres, más fuerte en los extremos de la distribución, y presentó los resultados a los responsables de la institución.","w4.big":"Varios años <small>de datos de toda la universidad, en varios departamentos</small>",
-    "k5":"Proyecto personal · Full stack","w5.p":"Quienes viajan a menudo tienen dificultades para seguir sus millas y puntos repartidos en muchos programas.","w5.b":"Un dashboard full stack, diseñado y construido de principio a fin, para movimientos, canjes y saldos, con visualizaciones interactivas y base de datos relacional.","w5.r":"Producto en producción en passageirointeligente.com.","w5.big":"En producción <small>producto construido en solitario</small>",
-    "exp.title":"Dónde he trabajado","j1.when":"Oct 2025 – actualidad","j1.t":"Investigadora Postdoctoral, LLMs e IA Generativa","j1.a":"Construyo pipelines de RAG y agentes autónomos multiturno con LangChain y LangGraph, integrando modelos de OpenAI y Hugging Face.","j1.b":"Diseñé FACTRIA y un chatbot de IA generativa basado en él, evaluado con usuarios en cuatro casos reales.","j1.c":"Convierto prototipos de investigación en herramientas para los socios del consorcio Erasmus+ IDEAL, de siete miembros.",
-    "j2.t":"Investigadora Doctoral, PLN e IA Responsable","j2.a":"Ajusté GPT-3 para automatizar la codificación cualitativa de textos (F1 = 0,87, κ = 0,77 frente a anotadores humanos).","j2.b":"Construí pipelines de datos de principio a fin para detectar y medir sesgos en grandes bases de datos institucionales.","j2.c":"Presenté resultados a los responsables de la institución; 5 artículos como primera autora, incluido IEEE ICALT 2025.",
-    "j3.t":"Profesora Asistente, Recuperación de Información","j3.org":"UPF · Grado en Ingeniería Matemática en Ciencia de Datos","j3.a":"Enseñé búsqueda y ranking, de TF-IDF y BM25 a embeddings densos, IR neuronal y RAG, y orienté a estudiantes en la construcción de estos sistemas en Python.",
-    "j4.t":"Responsable de TI","j4.a":"Lideré la implantación del ERP en toda la empresa (Finanzas, RR. HH., Logística, Ventas y Contabilidad), a cargo de los requisitos de integración, la migración de datos y la alineación con las áreas.",
-    "skills.title":"Stack técnico","s1":"LLMs y agentes","s2":"ML y Deep Learning","s3":"PLN y búsqueda","s4":"Lenguajes","s5":"Datos y estadística","s6":"Herramientas y nube",
-    "bg.title":"Formación e investigación","bg.edu":"Formación","e1":"Doctorado en Tecnologías de la Información y las Comunicaciones","e2":"Máster en Ciencias de la Computación (Machine Learning)","e3":"Grado en Ciencias de la Computación","l1":"Portugués","l1v":"nativo","l2":"Inglés","l2v":"fluido","l3":"Español","l3v":"profesional","bg.pubs":"Publicaciones destacadas","bg.scholar":"Las 10 publicaciones en Google Scholar ↗",
-    "ct.title":"Hablemos","ct.intro":"Siempre me gusta hablar de LLMs, IA generativa y machine learning aplicado, ya sea sobre un nuevo proyecto, una colaboración o simplemente para intercambiar ideas.","footer":"Barcelona, España"}
+      pt:{
+        "nav.what":"Áreas de atuação","nav.work":"Projetos","nav.exp":"Experiência","nav.skills":"Competências","nav.bg":"Formação","nav.cta":"Fale comigo",
+        "hero.avail":"Baseada em Barcelona, Espanha","hero.eyebrow":"AI Research Engineer · Sistemas com LLMs",
+        "hero.bio":"Transformo <strong>pesquisa em IA em sistemas confiáveis</strong> — de pipelines RAG e agentes multiturno a modelos ajustados e avaliados com rigor. Doutora em TIC, com foco em IA responsável e ferramentas úteis na prática.",
+        "tag.ft":"Fine-tuning e avaliação","hero.work":"Ver projetos em destaque",
+        "m1":"F1 de classificador GPT-3 ajustado, acima dos modelos clássicos de ML","m2":"Concordância com anotadores humanos na codificação de transcrições de aula","m3":"Publicações revisadas por pares em IEEE, Springer LNCS e Taylor & Francis",
+        "what.title":"No que eu trabalho","what.intro":"Atuo no ciclo completo: definir o problema, construir o sistema, medir se ele realmente funciona e garantir que se comporte de forma segura.",
+        "c1.t":"Aplicações com LLMs e agentes de IA","c1.d":"Agentes conversacionais autônomos com raciocínio em múltiplos turnos, construídos com LangChain e LangGraph e conectados a modelos da OpenAI e do Hugging Face.",
+        "c2.t":"Retrieval-Augmented Generation (RAG)","c2.d":"Pipelines de RAG de ponta a ponta: embeddings densos, busca vetorial, recuperação e geração fundamentada, para que as respostas venham dos seus próprios dados.",
+        "c3.t":"Fine-tuning e avaliação de modelos","c3.d":"Ajuste de modelos de linguagem e comparação com baselines e com o julgamento humano, usando métricas claras (F1, κ de Cohen) em vez de achismo.",
+        "c4.t":"IA responsável e segura","c4.d":"Detecção de vieses, análise de equidade e frameworks que orientam assistentes de IA generativa a um comportamento seguro e sensível ao contexto.",
+        "work.title":"Estudos de caso","work.intro":"Projetos selecionados que mostram como transformo pesquisa e ideias técnicas em sistemas com resultados mensuráveis.",
+        "lbl.p":"Problema","lbl.b":"Minha contribuição","lbl.r":"Resultado","lbl.paper":"Ler o artigo ↗","lbl.visit":"Visitar o site ↗",
+        "k1":"Assistente de IA generativa","w1.t":"Um chatbot de IA que ajuda as pessoas a questionar os dados em vez de confiar cegamente neles","w1.p":"Gestores liam dashboards de analytics ao pé da letra e não percebiam fontes ocultas de viés.","w1.b":"Desenhei o FACTRIA para organizar fatores de viés em quatro áreas e usei o framework para fundamentar um chatbot de IA generativa que ajuda as pessoas a fazer perguntas melhores sobre seus dados.","w1.r":"Avaliado com usuários reais em quatro casos autênticos; aceito no Journal of Universal Computer Science.","w1.s":"casos reais avaliados com usuários",
+        "k2":"Fine-tuning de LLM · PLN","w2.t":"Automatizando horas de anotação manual de textos com um GPT-3 ajustado","w2.p":"Codificar transcrições de aulas à mão era lento, caro e difícil de escalar.","w2.b":"Um classificador de texto baseado em um modelo GPT-3 (curie) ajustado, comparado com modelos clássicos de machine learning.","w2.r":"O modelo ajustado teve o melhor desempenho e alcançou concordância substancial com anotadores humanos. Publicado no EC-TEL 2023 (Springer LNCS).","w2.s":"κ = 0,77 em relação a anotadores humanos",
+        "k4":"Ciência de dados · Equidade","w4.t":"Detecção de vieses em dados institucionais em larga escala","w4.p":"Uma universidade tomava decisões com base em notas de pesquisas sem saber se essas notas tinham vieses.","w4.b":"Pipelines de análise de ponta a ponta, com curadoria de dados, análise exploratória e testes de hipótese ao longo de vários anos e departamentos.","w4.r":"Encontrou evidências de viés de gênero contra mulheres, mais forte nos extremos da distribuição das notas, e apresentou os resultados aos gestores da instituição.","w4.big":"Vários anos <small>de dados de toda a universidade, em vários departamentos</small>",
+        "k5":"Projeto pessoal · Full stack","w5.p":"Quem viaja com frequência tem dificuldade em acompanhar milhas e pontos espalhados por vários programas.","w5.b":"Um dashboard full stack, projetado e construído de ponta a ponta, para lançamentos, resgates e saldos, com visualizações interativas e banco de dados relacional.","w5.r":"Produto no ar em passageirointeligente.com.","w5.big":"No ar <small>produto construído sozinha</small>",
+        "k6":"Pesquisa atual · Sistemas com LLMs","w6.t":"Pipelines RAG e agentes multiturno","w6.p":"Protótipos de pesquisa precisam de recuperação fundamentada e interações confiáveis em várias etapas.","w6.b":"Desenvolvo pipelines RAG de ponta a ponta e agentes autônomos com LangChain e LangGraph, integrando modelos da OpenAI e do Hugging Face.","w6.label":"Foco","w6.focus":"Pipelines RAG, fluxos de agentes multiturno e integração de modelos.","w6.big":"Sistemas com LLMs <small>pipelines RAG e agentes multiturno</small>",
+        "exp.title":"Onde trabalhei","exp.intro":"Da pesquisa atual com LLMs e protótipos aplicados à pesquisa em PLN, ensino e sistemas empresariais.","j1.when":"Out 2025 – atual","j1.t":"Pesquisadora de Pós-Doutorado, LLMs e IA Generativa","j1.a":"Construo pipelines de RAG e agentes autônomos com múltiplos turnos usando LangChain e LangGraph, integrando modelos da OpenAI e do Hugging Face.","j1.b":"Criei o FACTRIA e um chatbot de IA generativa baseado nele, avaliado com usuários em quatro casos reais.","j1.c":"Transformo protótipos de pesquisa em ferramentas usadas por pessoas reais.",
+        "j2.t":"Pesquisadora de Doutorado, PLN e IA Responsável","j2.a":"Fiz fine-tuning do GPT-3 para automatizar a codificação qualitativa de textos (F1 = 0,87, κ = 0,77 em relação a anotadores humanos).","j2.b":"Construí pipelines de dados de ponta a ponta para detectar e medir vieses em grandes bases institucionais.","j2.c":"Apresentei resultados a gestores da instituição; 5 artigos como primeira autora, incluindo o IEEE ICALT 2025.",
+        "j3.t":"Professora Assistente, Recuperação de Informação","j3.org":"UPF · Graduação em Engenharia Matemática em Ciência de Dados","j3.a":"Ensinei busca e ranqueamento, de TF-IDF e BM25 a embeddings densos, IR neural e RAG, e orientei alunos na construção desses sistemas em Python.",
+        "j4.t":"Gerente de TI","j4.a":"Liderei a implantação do ERP em toda a empresa (Financeiro, RH, Logística, Vendas e Contabilidade), sendo responsável pelos requisitos de integração, pela migração de dados e pelo alinhamento com as áreas.",
+        "skills.title":"Competências técnicas","skills.intro":"Um conjunto focado de métodos e ferramentas, demonstrado nos projetos e resultados acima.","s1":"Sistemas com LLMs e agentes","s2":"ML, fine-tuning e avaliação","s3":"PLN, busca e IA responsável","s4":"Dados e engenharia",
+        "bg.title":"Formação e pesquisa","bg.intro":"Pesquisa em IA responsável, aliada a engenharia aplicada e produção acadêmica.","bg.edu":"Formação","e1":"Doutorado em Tecnologias da Informação e Comunicação","e2":"Mestrado em Ciência da Computação (Machine Learning)","e3":"Bacharelado em Ciência da Computação","l1":"Português","l1v":"nativo","l2":"Inglês","l2v":"fluente","l3":"Espanhol","l3v":"profissional","bg.pubs":"Publicações selecionadas","bg.scholar":"Todas as 10 publicações no Google Scholar ↗","p1.meta":"2026 · Aceito no Journal of Universal Computer Science",
+        "ct.title":"Vamos conversar","ct.intro":"Gosto de trabalhar com LLMs e machine learning aplicado, especialmente em problemas que exigem avaliação cuidadosa e desenvolvimento responsável.","footer":"Barcelona, Espanha"
+      },
+      es:{
+        "nav.what":"Áreas de trabajo","nav.work":"Proyectos","nav.exp":"Experiencia","nav.skills":"Habilidades","nav.bg":"Formación","nav.cta":"Contacto",
+        "hero.avail":"Con base en Barcelona, España","hero.eyebrow":"AI Research Engineer · Sistemas con LLMs",
+        "hero.bio":"Transformo <strong>investigación en IA en sistemas fiables</strong>: desde pipelines RAG y agentes multiturno hasta modelos ajustados y evaluados con rigor. Doctora en TIC, centrada en IA responsable y herramientas útiles en la práctica.",
+        "tag.ft":"Fine-tuning y evaluación","hero.work":"Ver proyectos destacados",
+        "m1":"F1 de un clasificador GPT-3 ajustado, por encima de los modelos clásicos de ML","m2":"Concordancia con anotadores humanos al codificar transcripciones de clase","m3":"Publicaciones revisadas por pares en IEEE, Springer LNCS y Taylor & Francis",
+        "what.title":"En qué trabajo","what.intro":"Trabajo en todo el ciclo: plantear el problema, construir el sistema, medir si realmente funciona y asegurar que se comporte de forma segura.",
+        "c1.t":"Aplicaciones con LLMs y agentes de IA","c1.d":"Agentes conversacionales autónomos con razonamiento multiturno, construidos con LangChain y LangGraph y conectados a modelos de OpenAI y Hugging Face.",
+        "c2.t":"Retrieval-Augmented Generation (RAG)","c2.d":"Pipelines de RAG de principio a fin: embeddings densos, búsqueda vectorial, recuperación y generación fundamentada, para que las respuestas salgan de tus propios datos.",
+        "c3.t":"Fine-tuning y evaluación de modelos","c3.d":"Ajuste de modelos de lenguaje y comparación con baselines y con el juicio humano, con métricas claras (F1, κ de Cohen) en lugar de suposiciones.",
+        "c4.t":"IA responsable y segura","c4.d":"Detección de sesgos, análisis de equidad y frameworks que orientan a los asistentes de IA generativa hacia un comportamiento seguro y sensible al contexto.",
+        "work.title":"Casos de estudio","work.intro":"Proyectos seleccionados que muestran cómo convierto investigación e ideas técnicas en sistemas con resultados medibles.",
+        "lbl.p":"Problema","lbl.b":"Mi contribución","lbl.r":"Resultado","lbl.paper":"Leer el artículo ↗","lbl.visit":"Visitar el sitio ↗",
+        "k1":"Asistente de IA generativa","w1.t":"Un chatbot de IA que ayuda a cuestionar los datos en lugar de confiar ciegamente en ellos","w1.p":"Los responsables leían los dashboards de analítica al pie de la letra y pasaban por alto fuentes ocultas de sesgo.","w1.b":"Diseñé FACTRIA para organizar factores de sesgo en cuatro áreas y lo utilicé para fundamentar un chatbot de IA generativa que ayuda a formular mejores preguntas sobre los datos.","w1.r":"Evaluado con usuarios reales en cuatro casos auténticos; aceptado en el Journal of Universal Computer Science.","w1.s":"casos reales evaluados con usuarios",
+        "k2":"Fine-tuning de LLM · PLN","w2.t":"Automatizar horas de anotación manual de textos con un GPT-3 ajustado","w2.p":"Codificar a mano las transcripciones de clase era lento, costoso y difícil de escalar.","w2.b":"Un clasificador de texto basado en un modelo GPT-3 (curie) ajustado, comparado con modelos clásicos de machine learning.","w2.r":"El modelo ajustado fue el de mejor rendimiento y alcanzó una concordancia sustancial con anotadores humanos. Publicado en EC-TEL 2023 (Springer LNCS).","w2.s":"κ = 0,77 frente a anotadores humanos",
+        "k4":"Ciencia de datos · Equidad","w4.t":"Detección de sesgos en datos institucionales a gran escala","w4.p":"Una universidad tomaba decisiones basadas en encuestas sin saber si esas puntuaciones estaban sesgadas.","w4.b":"Pipelines de análisis de principio a fin, con curación de datos, análisis exploratorio y contraste de hipótesis a lo largo de varios años y departamentos.","w4.r":"Encontró evidencia de sesgo de género contra las mujeres, más fuerte en los extremos de la distribución, y presentó los resultados a los responsables de la institución.","w4.big":"Varios años <small>de datos de toda la universidad, en varios departamentos</small>",
+        "k5":"Proyecto personal · Full stack","w5.p":"Quienes viajan a menudo tienen dificultades para seguir sus millas y puntos repartidos en muchos programas.","w5.b":"Un dashboard full stack, diseñado y construido de principio a fin, para movimientos, canjes y saldos, con visualizaciones interactivas y base de datos relacional.","w5.r":"Producto en producción en passageirointeligente.com.","w5.big":"En producción <small>producto construido en solitario</small>",
+        "k6":"Investigación actual · Sistemas con LLMs","w6.t":"Pipelines RAG y agentes multiturno","w6.p":"Los prototipos de investigación necesitan recuperación fundamentada e interacciones fiables de varios pasos.","w6.b":"Desarrollo pipelines RAG de principio a fin y agentes autónomos con LangChain y LangGraph, integrando modelos de OpenAI y Hugging Face.","w6.label":"Enfoque","w6.focus":"Pipelines RAG, flujos de agentes multiturno e integración de modelos.","w6.big":"Sistemas con LLMs <small>pipelines RAG y agentes multiturno</small>",
+        "exp.title":"Dónde he trabajado","exp.intro":"Desde la investigación actual con LLMs y los prototipos aplicados hasta la investigación en PLN, la docencia y los sistemas empresariales.","j1.when":"Oct 2025 – actualidad","j1.t":"Investigadora Postdoctoral, LLMs e IA Generativa","j1.a":"Construyo pipelines de RAG y agentes autónomos multiturno con LangChain y LangGraph, integrando modelos de OpenAI y Hugging Face.","j1.b":"Diseñé FACTRIA y un chatbot de IA generativa basado en él, evaluado con usuarios en cuatro casos reales.","j1.c":"Convierto prototipos de investigación en herramientas utilizadas por personas reales.",
+        "j2.t":"Investigadora Doctoral, PLN e IA Responsable","j2.a":"Ajusté GPT-3 para automatizar la codificación cualitativa de textos (F1 = 0,87, κ = 0,77 frente a anotadores humanos).","j2.b":"Construí pipelines de datos de principio a fin para detectar y medir sesgos en grandes bases de datos institucionales.","j2.c":"Presenté resultados a los responsables de la institución; 5 artículos como primera autora, incluido IEEE ICALT 2025.",
+        "j3.t":"Profesora Asistente, Recuperación de Información","j3.org":"UPF · Grado en Ingeniería Matemática en Ciencia de Datos","j3.a":"Enseñé búsqueda y ranking, de TF-IDF y BM25 a embeddings densos, IR neuronal y RAG, y orienté a estudiantes en la construcción de estos sistemas en Python.",
+        "j4.t":"Responsable de TI","j4.a":"Lideré la implantación del ERP en toda la empresa (Finanzas, RR. HH., Logística, Ventas y Contabilidad), a cargo de los requisitos de integración, la migración de datos y la alineación con las áreas.",
+        "skills.title":"Competencias técnicas","skills.intro":"Un conjunto centrado de métodos y herramientas, demostrado en los proyectos y resultados anteriores.","s1":"Sistemas con LLMs y agentes","s2":"ML, fine-tuning y evaluación","s3":"PLN, búsqueda e IA responsable","s4":"Datos e ingeniería",
+        "bg.title":"Formación e investigación","bg.intro":"Investigación en IA responsable, respaldada por ingeniería aplicada y una sólida trayectoria de publicaciones.","bg.edu":"Formación","e1":"Doctorado en Tecnologías de la Información y las Comunicaciones","e2":"Máster en Ciencias de la Computación (Machine Learning)","e3":"Grado en Ciencias de la Computación","l1":"Portugués","l1v":"nativo","l2":"Inglés","l2v":"fluido","l3":"Español","l3v":"profesional","bg.pubs":"Publicaciones destacadas","bg.scholar":"Las 10 publicaciones en Google Scholar ↗","p1.meta":"2026 · Aceptado en Journal of Universal Computer Science",
+        "ct.title":"Hablemos","ct.intro":"Me gusta trabajar con LLMs y machine learning aplicado, especialmente en problemas que requieren una evaluación cuidadosa y un desarrollo responsable.","footer":"Barcelona, España"
+      }
     };
     var EN={};document.querySelectorAll('[data-i18n]').forEach(function(el){EN[el.getAttribute('data-i18n')]=el.innerHTML;});
-    function setLang(l){var t=l==='en'?EN:T[l];document.querySelectorAll('[data-i18n]').forEach(function(el){var v=t[el.getAttribute('data-i18n')];if(v!==undefined)el.innerHTML=v;});['en','pt','es'].forEach(function(x){document.getElementById('btn-'+x).classList.toggle('active',x===l);});document.documentElement.lang=l;try{localStorage.setItem('fm_lang',l);}catch(e){}}
+    var PAGE_META={
+      en:{title:'Francielle Marques — AI Research Engineer · LLMs, RAG & Agents',description:'AI Research Engineer in Barcelona turning research into reliable LLM systems: RAG, multi-turn agents, model evaluation and responsible AI.',locale:'en_US',menu:'Open navigation menu'},
+      pt:{title:'Francielle Marques — Engenheira de Pesquisa em IA · LLMs, RAG e Agentes',description:'Engenheira de pesquisa em IA em Barcelona, transformando pesquisa em sistemas confiáveis com LLMs, RAG, agentes multiturno, avaliação e IA responsável.',locale:'pt_BR',menu:'Abrir menu de navegação'},
+      es:{title:'Francielle Marques — Ingeniera de Investigación en IA · LLMs, RAG y Agentes',description:'Ingeniera de investigación en IA en Barcelona; convierto investigación en sistemas fiables con LLMs, RAG, agentes multiturno, evaluación e IA responsable.',locale:'es_ES',menu:'Abrir menú de navegación'}
+    };
+    function setLang(l){var t=l==='en'?EN:T[l],m=PAGE_META[l]||PAGE_META.en;document.querySelectorAll('[data-i18n]').forEach(function(el){var v=t[el.getAttribute('data-i18n')];if(v!==undefined)el.innerHTML=v;});['en','pt','es'].forEach(function(x){document.getElementById('btn-'+x).classList.toggle('active',x===l);});document.documentElement.lang=l;document.title=m.title;document.querySelector('meta[name="description"]').content=m.description;document.querySelector('meta[property="og:title"]').content=m.title;document.querySelector('meta[property="og:description"]').content=m.description;document.querySelector('meta[name="twitter:title"]').content=m.title;document.querySelector('meta[name="twitter:description"]').content=m.description;document.querySelector('meta[property="og:locale"]').content=m.locale;document.getElementById('hamburger').setAttribute('aria-label',m.menu);try{localStorage.setItem('fm_lang',l);}catch(e){}}
     (function(){var s=null;try{s=localStorage.getItem('fm_lang');}catch(e){}if(!s){var n=(navigator.language||'en').slice(0,2);s=(n==='pt'||n==='es')?n:'en';}if(s!=='en')setLang(s);})();
     var obs=new IntersectionObserver(function(es){es.forEach(function(e,i){if(e.isIntersecting){setTimeout(function(){e.target.classList.add('in');},i*60);obs.unobserve(e.target);}});},{threshold:0.08});
     document.querySelectorAll('.fade').forEach(function(el){obs.observe(el);});
     var secs=document.querySelectorAll('section[id],header[id]');var links=document.querySelectorAll('.nav-links a');
     window.addEventListener('scroll',function(){var c='';secs.forEach(function(s){if(window.scrollY>=s.offsetTop-120)c=s.id;});links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+c);});});
     var hb=document.getElementById('hamburger'),dr=document.getElementById('nav-drawer');
-    hb.addEventListener('click',function(){dr.classList.toggle('open');});
-    dr.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){dr.classList.remove('open');});});
+    hb.addEventListener('click',function(){var open=dr.classList.toggle('open');hb.setAttribute('aria-expanded',String(open));});
+    dr.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){dr.classList.remove('open');hb.setAttribute('aria-expanded','false');});});
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Francielle Marques","alternateName":"Francielle Marques do Nascimento","jobTitle":"AI Research Engineer","description":"AI Research Engineer building LLM applications, RAG pipelines and AI agents. PhD in ICT.","url":"https://www.franciellemarques.com","image":"https://www.franciellemarques.com/francielle.png","address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Universitat Pompeu Fabra"},{"@type":"CollegeOrUniversity","name":"Universidade Federal do Rio Grande do Sul"},{"@type":"CollegeOrUniversity","name":"Universidade Federal de Mato Grosso"}],"knowsAbout":["Large Language Models","Generative AI","Retrieval-Augmented Generation","AI Agents","LangChain","LangGraph","Natural Language Processing","Responsible AI","Machine Learning"],"knowsLanguage":["pt","en","es"],"sameAs":["https://linkedin.com/in/franciellemdn","https://github.com/franciellemdn","https://scholar.google.com/citations?user=-g0cVvcAAAAJ","https://orcid.org/0000-0002-1992-8728"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Francielle Marques","alternateName":"Francielle Marques do Nascimento","jobTitle":"AI Research Engineer","description":"AI Research Engineer in Barcelona turning research into reliable LLM systems: RAG, multi-turn agents, model evaluation and responsible AI.","url":"https://www.franciellemarques.com","image":"https://www.franciellemarques.com/francielle.png","address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Universitat Pompeu Fabra"},{"@type":"CollegeOrUniversity","name":"Universidade Federal do Rio Grande do Sul"},{"@type":"CollegeOrUniversity","name":"Universidade Federal de Mato Grosso"}],"knowsAbout":["Large Language Models","Generative AI","Retrieval-Augmented Generation","AI Agents","LangChain","LangGraph","Natural Language Processing","Responsible AI","Machine Learning"],"knowsLanguage":["pt","en","es"],"sameAs":["https://linkedin.com/in/franciellemdn","https://github.com/franciellemdn","https://scholar.google.com/citations?user=-g0cVvcAAAAJ","https://orcid.org/0000-0002-1992-8728"]}</script>
 </body>
 </html>
